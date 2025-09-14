@@ -1,0 +1,53 @@
+{
+    "resourceType": "Composition",
+    "id": "809933",
+    "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-09-14T06:11:47.428+00:00",
+        "source": "#HuskeXO7XkjsgJD1"
+    },
+    "status": "final",
+    "type": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "34133-9",
+                "display": "Summary of episode note"
+            }
+        ]
+    },
+    "subject": [
+        {
+            "reference": "Patient/809929"
+        }
+    ],
+    "encounter": {
+        "reference": "Encounter/809931"
+    },
+    "date": "2025-09-11T10:00:00Z",
+    "author": [
+        {
+            "reference": "Practitioner/809930",
+            "display": "Dr. Juan Torres"
+        }
+    ],
+    "title": "Resumen de consulta ambulatoria",
+    "section": [
+        {
+            "title": "Notas clínicas",
+            "text": {
+                "status": "generated",
+                "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Paciente refiere dolor lumbar agudo. Se indica reposo y control en 7 días.</div>"
+            }
+        },
+        {
+            "title": "Observaciones",
+            "entry": [
+                {
+                    "reference": "Observation/809932",
+                    "display": "Peso corporal 65 kg"
+                }
+            ]
+        }
+    ]
+}

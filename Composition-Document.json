@@ -1,0 +1,191 @@
+{
+    "resourceType": "Bundle",
+    "id": "e2c9d2e6-7703-47a5-a3a8-aabda569fe15",
+    "meta": {
+        "lastUpdated": "2025-09-14T06:18:45.123+00:00"
+    },
+    "type": "document",
+    "total": 1,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Composition/809933/$document"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Composition/809933",
+            "resource": {
+                "resourceType": "Composition",
+                "id": "809933",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-14T06:11:47.428+00:00",
+                    "source": "#HuskeXO7XkjsgJD1"
+                },
+                "status": "final",
+                "type": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "34133-9",
+                            "display": "Summary of episode note"
+                        }
+                    ]
+                },
+                "subject": [
+                    {
+                        "reference": "Patient/809929"
+                    }
+                ],
+                "encounter": {
+                    "reference": "Encounter/809931"
+                },
+                "date": "2025-09-11T10:00:00Z",
+                "author": [
+                    {
+                        "reference": "Practitioner/809930",
+                        "display": "Dr. Juan Torres"
+                    }
+                ],
+                "title": "Resumen de consulta ambulatoria",
+                "section": [
+                    {
+                        "title": "Notas clínicas",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Paciente refiere dolor lumbar agudo. Se indica reposo y control en 7 días.</div>"
+                        }
+                    },
+                    {
+                        "title": "Observaciones",
+                        "entry": [
+                            {
+                                "reference": "Observation/809932",
+                                "display": "Peso corporal 65 kg"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "search": {
+                "mode": "match"
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Patient/809929",
+            "resource": {
+                "resourceType": "Patient",
+                "id": "809929",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-14T06:02:45.096+00:00",
+                    "source": "#YNP1QurgLRzNgklD"
+                },
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div class=\"hapiHeaderText\">Laura <b>PÉREZ </b></div><table class=\"hapiPropertyTable\"><tbody><tr><td>Date of birth</td><td><span>15 March 1995</span></td></tr></tbody></table></div>"
+                },
+                "name": [
+                    {
+                        "family": "Pérez",
+                        "given": [
+                            "Laura"
+                        ]
+                    }
+                ],
+                "gender": "female",
+                "birthDate": "1995-03-15"
+            },
+            "search": {
+                "mode": "include"
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Practitioner/809930",
+            "resource": {
+                "resourceType": "Practitioner",
+                "id": "809930",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-14T06:03:06.933+00:00",
+                    "source": "#uVIrjw2CLfDS7KkJ"
+                },
+                "name": [
+                    {
+                        "family": "Torres",
+                        "given": [
+                            "Juan"
+                        ]
+                    }
+                ],
+                "gender": "male"
+            },
+            "search": {
+                "mode": "include"
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Encounter/809931",
+            "resource": {
+                "resourceType": "Encounter",
+                "id": "809931",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-14T06:05:14.945+00:00",
+                    "source": "#DUcxp4mKOmufzoo7"
+                },
+                "status": "completed",
+                "subject": {
+                    "reference": "Patient/809929"
+                }
+            },
+            "search": {
+                "mode": "include"
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Observation/809932",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "809932",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-14T06:07:00.182+00:00",
+                    "source": "#uAUvMpwhmlp0NmJC"
+                },
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "29463-7",
+                            "display": "Body Weight"
+                        }
+                    ],
+                    "text": "Peso corporal"
+                },
+                "subject": {
+                    "reference": "Patient/809929"
+                },
+                "encounter": {
+                    "reference": "Encounter/809931"
+                },
+                "performer": [
+                    {
+                        "reference": "Practitioner/809930"
+                    }
+                ],
+                "valueQuantity": {
+                    "value": 65,
+                    "unit": "kg",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "kg"
+                }
+            },
+            "search": {
+                "mode": "include"
+            }
+        }
+    ]
+}
