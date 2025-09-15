@@ -1,0 +1,122 @@
+{
+    "resourceType": "Bundle",
+    "id": "809955",
+    "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-09-14T23:18:41.792+00:00",
+        "source": "#R96vTxpgobQ25NsV"
+    },
+    "type": "document",
+    "entry": [
+        {
+            "fullUrl": "urn:uuid:comp1",
+            "resource": {
+                "resourceType": "Composition",
+                "status": "final",
+                "type": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "34133-9",
+                            "display": "Resumen de atención ambulatoria"
+                        }
+                    ],
+                    "text": "Nota clínica ambulatoria"
+                },
+                "subject": [
+                    {
+                        "reference": "urn:uuid:patient1"
+                    }
+                ],
+                "encounter": {
+                    "reference": "urn:uuid:encounter1"
+                },
+                "date": "2025-09-14T10:15:00+02:00",
+                "author": [
+                    {
+                        "reference": "Practitioner/809230"
+                    }
+                ],
+                "title": "Documento clínico de atención ambulatoria",
+                "section": [
+                    {
+                        "title": "Motivo de consulta",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Dolor abdominal leve</div>"
+                        }
+                    },
+                    {
+                        "title": "Observaciones clínicas",
+                        "entry": [
+                            {
+                                "reference": "urn:uuid:obs1"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:patient1",
+            "resource": {
+                "resourceType": "Patient",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div class=\"hapiHeaderText\">Maria <b>GARCÍA </b></div><table class=\"hapiPropertyTable\"><tbody><tr><td>Date of birth</td><td><span>12 May 1990</span></td></tr></tbody></table></div>"
+                },
+                "name": [
+                    {
+                        "use": "official",
+                        "family": "García",
+                        "given": [
+                            "Maria"
+                        ]
+                    }
+                ],
+                "gender": "female",
+                "birthDate": "1990-05-12"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:encounter1",
+            "resource": {
+                "resourceType": "Encounter",
+                "status": "completed",
+                "subject": {
+                    "reference": "urn:uuid:patient1"
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:obs1",
+            "resource": {
+                "resourceType": "Observation",
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "8310-5",
+                            "display": "Body temperature"
+                        }
+                    ],
+                    "text": "Temperatura corporal"
+                },
+                "subject": {
+                    "reference": "urn:uuid:patient1"
+                },
+                "encounter": {
+                    "reference": "urn:uuid:encounter1"
+                },
+                "effectiveDateTime": "2025-09-14T09:30:00+02:00",
+                "valueQuantity": {
+                    "value": 37.2,
+                    "unit": "°C",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "Cel"
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "resourceType": "Bundle",
+    "id": "bd9e5968-5df6-4dac-a0ff-18281c6d7f45",
+    "meta": {
+        "lastUpdated": "2025-09-14T23:21:32.977+00:00"
+    },
+    "type": "searchset",
+    "total": 1,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Patient?birthdate=eq1990-05-12&name=Garc%C3%ADa"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Patient/809951",
+            "resource": {
+                "resourceType": "Patient",
+                "id": "809951",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-14T22:47:21.887+00:00",
+                    "source": "#vcCYys7Rl9vKuBCn"
+                },
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div class=\"hapiHeaderText\">Maria <b>GARCÍA </b></div><table class=\"hapiPropertyTable\"><tbody><tr><td>Date of birth</td><td><span>12 May 1990</span></td></tr></tbody></table></div>"
+                },
+                "name": [
+                    {
+                        "use": "official",
+                        "family": "García",
+                        "given": [
+                            "Maria"
+                        ]
+                    }
+                ],
+                "gender": "female",
+                "birthDate": "1990-05-12"
+            },
+            "search": {
+                "mode": "match"
+            }
+        }
+    ]
+}
