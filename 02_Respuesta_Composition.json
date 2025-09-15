@@ -1,0 +1,54 @@
+{
+    "resourceType": "Composition",
+    "id": "810016",
+    "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-09-15T19:46:21.610+00:00",
+        "source": "#ZYorc8U8EVYQK9hU"
+    },
+    "status": "final",
+    "type": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "29463-7",
+                "display": "Discharge summary"
+            }
+        ],
+        "text": "Resumen de atención ambulatoria"
+    },
+    "subject": [
+        {
+            "reference": "Patient/810013",
+            "display": "Manuel Gonzales"
+        }
+    ],
+    "encounter": {
+        "reference": "Encounter/810014"
+    },
+    "date": "2025-09-12T09:30:00-05:00",
+    "author": [
+        {
+            "display": "Dr. Juan Pérez"
+        }
+    ],
+    "title": "Nota clínica - Consulta Ambulatoria",
+    "section": [
+        {
+            "title": "Nota clínica",
+            "text": {
+                "status": "generated",
+                "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Paciente varón de 33 años, consulta ambulatoria de control. Sin complicaciones. Evolución favorable.</p></div>"
+            }
+        },
+        {
+            "title": "Observaciones",
+            "entry": [
+                {
+                    "reference": "Observation/810015",
+                    "display": "Peso corporal: 72 kg"
+                }
+            ]
+        }
+    ]
+}
